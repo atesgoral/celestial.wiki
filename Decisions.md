@@ -1,0 +1,1 @@
+MIDI clock signals come in too frequently. They're too spammy to be useful, unless they're just used for awareness of BPM somehow.
